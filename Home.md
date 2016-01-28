@@ -1,3 +1,5 @@
+# mDevTalk #1 (14.1.2016)   Petr Hamerník: Textová analytika v mobilních aplikacích
+
 Třetí přednáška historicky prvního mDevTalku, který proběhl 14. ledna 2016 na FIT ČVUT. 
 
 Video: [https://www.youtube.com/watch?v=V2sAcdsqDyA](https://www.youtube.com/watch?v=V2sAcdsqDyA)
