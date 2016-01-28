@@ -12,15 +12,12 @@ Zkoumání možnosti textové analytiky pomocí Geneea Interpretoru a jeho zapoj
 
 
 **Celý program mDevTalk #1:**
+* Petr Zadražil: TensorFlow v mobilních aplikacích 
+* Petr Šíma: Principy funkcionálně reaktivního programovaní
+* Petr Hamerník: Textová analytika v mobilních aplikacích
 
-Petr Zadražil: TensorFlow v mobilních aplikacích 
-Petr Šíma: Principy funkcionálně reaktivního programovaní
-Petr Hamerník: Textová analytika v mobilních aplikacích
-
-Web: [http://mdevtalk.cz](http://mdevtalk.cz)
-
-E-mail: [info@mdevtalk.cz](mailto:info@mdevtalk.cz)
-
-FB: [https://facebook.com/mdevtalk](https://facebook.com/mdevtalk)
-
-Twitter: [https://twitter.com/mdevtalk](https://twitter.com/mdevtalk)
+**Více na:**
+* Web: [http://mdevtalk.cz](http://mdevtalk.cz)
+* E-mail: [info@mdevtalk.cz](mailto:info@mdevtalk.cz)
+* FB: [https://facebook.com/mdevtalk](https://facebook.com/mdevtalk)
+* Twitter: [https://twitter.com/mdevtalk](https://twitter.com/mdevtalk)
